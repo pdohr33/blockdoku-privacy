@@ -10,6 +10,9 @@
     .muted { color: #666; margin-top: 6px; }
     h2 { margin-top: 24px; }
     code { background: #f3f3f3; padding: 2px 6px; border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; margin: 8px 0; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #f7f7f7; }
   </style>
 </head>
 <body>
@@ -17,25 +20,53 @@
   <div class="muted">Last updated: 2026-12-13</div>
 
   <h2>Summary</h2>
-  <p>Lineburst (formerly BlockDoku) is an offline puzzle game. The game stores progress and settings on your device. The app shows ads using Google AdMob.</p>
+  <p>Lineburst (formerly BlockDoku) is a block puzzle game for Android, published by Threethree Labs ("we"). You can play without creating an account, and we never ask for your name, email address or precise location.</p>
+  <p>Your scores, streaks and settings are saved on your device. To keep the game free and working, the app uses three Google services that receive some data from your device: <strong>Google AdMob</strong> (ads), <strong>Google Analytics for Firebase</strong> (app usage and ad measurement) and <strong>Google Play Games Services</strong> (sign-in and leaderboards). Android may also back up your game data to your Google account.</p>
 
-  <h2>Data we collect</h2>
+  <h2>Data the app uses</h2>
+  <table>
+    <tr><th>What</th><th>Where it goes</th><th>Why</th></tr>
+    <tr>
+      <td><strong>Game data:</strong> scores, best scores, levels, daily streaks and history, missions, saved games and settings.</td>
+      <td>Stored on your device. If Android backup is on for your device, Android may include it in your encrypted backup in your Google account.</td>
+      <td>To save your progress, restore it after a reinstall or on a new phone, and remember your settings.</td>
+    </tr>
+    <tr>
+      <td><strong>Advertising data:</strong> advertising ID and app set ID, IP address (used to estimate approximate location), device and app information, ad interactions (for example, views and taps), and diagnostics such as crash logs and app performance.</td>
+      <td>Google AdMob.</td>
+      <td>To show ads, limit how often you see them, measure their performance and prevent fraud. Ads may be personalized unless you opt out (see "Your choices").</td>
+    </tr>
+    <tr>
+      <td><strong>App usage and diagnostics:</strong> an app instance ID, device model, OS version, app version, approximate country (inferred from IP address), sessions, and in-app events, including the estimated revenue value of each ad shown.</td>
+      <td>Google Analytics for Firebase.</td>
+      <td>To understand how many people play, how the game performs, and how ads perform, so we can improve the game. We only see aggregated reports, not individual players.</td>
+    </tr>
+    <tr>
+      <td><strong>Play Games profile and scores:</strong> your Play Games player ID and gamer name, and the scores you submit to leaderboards (Free Play best score, Daily Challenge best score, Challenge Mode highest level).</td>
+      <td>Google Play Games Services. Leaderboard scores and your gamer name can be visible to other players, depending on your Play Games profile settings.</td>
+      <td>To sign you in to Play Games and show leaderboards.</td>
+    </tr>
+  </table>
+  <p>The app also uses Google Play's in-app review prompt (to ask, occasionally, whether you'd like to rate the game) and shows an optional daily reminder notification. The reminder is scheduled on your device; no server sends it.</p>
+
+  <h2>Who processes the data</h2>
+  <p>Google LLC provides AdMob, Analytics for Firebase, Play Games Services and Android backup. Google handles this data under its own terms and privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. See also how Google uses data from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+  <p>We do not sell your personal information, and we do not share it with anyone other than the Google services described above.</p>
+
+  <h2>Your choices</h2>
   <ul>
-    <li><strong>Local game data:</strong> scores, streaks, daily history, and settings are stored on your device only.</li>
-    <li><strong>Advertising data:</strong> the app uses Google AdMob. AdMob may collect device identifiers and basic diagnostics to serve and measure ads.</li>
+    <li><strong>Personalized ads:</strong> on Android, open <em>Settings &rsaquo; Google &rsaquo; Ads</em> (or <em>Settings &rsaquo; Privacy &rsaquo; Ads</em>) to delete or reset your advertising ID, or opt out of ads personalization. You'll still see ads, but they won't be personalized.</li>
+    <li><strong>Play Games:</strong> you can sign out, change your gamer name, or control who sees your activity in the Google Play Games app and your Play Games profile settings.</li>
+    <li><strong>Backup:</strong> you can turn off Android backup for your device in <em>Settings &rsaquo; Google &rsaquo; Backup</em>.</li>
+    <li><strong>Notifications:</strong> you can turn the daily reminder off in the game's settings or in Android's notification settings.</li>
+    <li><strong>Deleting your data:</strong> uninstalling the app deletes the game data stored on your device. Google keeps analytics and advertising data according to its retention policies; we use Google's default retention settings for Analytics for Firebase. To ask us about your data, email us at the address below.</li>
   </ul>
-
-  <h2>How we use data</h2>
-  <ul>
-    <li>To save your game progress and settings locally.</li>
-    <li>To display and measure ads (via AdMob).</li>
-  </ul>
-
-  <h2>Data sharing</h2>
-  <p>We do not sell your personal information. Advertising data may be processed by Google as part of AdMob ad serving and measurement.</p>
 
   <h2>Children</h2>
-  <p>Lineburst is not directed to children under 13.</p>
+  <p>Lineburst is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has used the app and you have concerns, contact us and we will help.</p>
+
+  <h2>Security</h2>
+  <p>Data sent to Google's services is transmitted over encrypted connections (HTTPS). Game data on your device is protected by Android's app sandbox.</p>
 
   <h2>Contact</h2>
   <p>Email: <strong>blockdokuapp@gmail.com</strong></p>
